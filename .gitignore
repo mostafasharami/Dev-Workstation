@@ -1,0 +1,15 @@
+logs/
+
+.env
+
+.idea/
+
+.vscode/
+
+.DS_Store
+
+*.log
+
+vendor/
+
+node_modules/
